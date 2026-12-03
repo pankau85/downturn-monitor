@@ -9,21 +9,21 @@ DFII10,10-Year TIPS real yield,pct,D,2026-12-01,2.88,5982,FRED,True
 CPIAUCSL,"CPI, all items (SA)",index,M,2026-10-01,337.476,813,FRED,True
 PCEPILFE,Core PCE price index (SA),index,M,2026-10-01,131.312,814,FRED,True
 DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-01,86.72,9556,FRED,True
-BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-01,3.51,785,FRED,True
-BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-01,0.95,784,FRED,True
+BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-02,3.48,786,FRED,True
+BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-02,0.94,785,FRED,True
 BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-01,1.56,10228,FRED,True
 NFCI,Chicago Fed National Financial Conditions Index,index,W,2026-11-27,-0.407,2917,FRED,True
 STLFSI4,St. Louis Fed Financial Stress Index,index,W,2026-11-27,-0.143,1718,FRED,True
 DRTSCILM,SLOOS: net % of banks tightening C&I standards (large/mid firms),pct,Q,2026-10-01,1.7,147,FRED,True
 SAHMREALTIME,Real-time Sahm Rule recession indicator,pct pts,M,2026-10-01,0.0,802,FRED,True
 UNRATE,Unemployment rate,pct,M,2026-10-01,4.1,813,FRED,True
-ICSA,Initial jobless claims (SA),persons,W,2026-11-21,189000.0,3125,FRED,True
-CCSA,Continued jobless claims (SA),persons,W,2026-11-14,1697000.0,3124,FRED,True
+ICSA,Initial jobless claims (SA),persons,W,2026-11-28,181000.0,3126,FRED,True
+CCSA,Continued jobless claims (SA),persons,W,2026-11-21,1730000.0,3125,FRED,True
 PAYEMS,Total nonfarm payrolls (SA),thousands,M,2026-10-01,159293.0,814,FRED,True
 CFNAIMA3,"Chicago Fed National Activity Index, 3-month MA",index,M,2026-10-01,-0.05,714,FRED,True
-WEI,Weekly Economic Index (Lewis-Mertens-Stock),index,W,2026-11-21,3.36,986,FRED,True
+WEI,Weekly Economic Index (Lewis-Mertens-Stock),index,W,2026-11-28,3.75,987,FRED,True
 PERMIT,"Building permits, new private housing (SAAR)",thousands,M,2026-10-01,1297.0,802,FRED,True
-NEWORDER,Mfg new orders: nondefense capital goods ex aircraft,USD mn,M,2026-10-01,89383.0,417,FRED,True
+NEWORDER,Mfg new orders: nondefense capital goods ex aircraft,USD mn,M,2026-10-01,89477.0,417,FRED,True
 INDPRO,Industrial production index,index,M,2026-10-01,102.2421,814,FRED,True
 GACDFSA066MSFRBPHI,Philadelphia Fed manufacturing: current general activity (SA),diffusion,M,2026-11-01,6.3,703,FRED,True
 GACDISA066MSFRBNY,Empire State manufacturing: general business conditions (SA),diffusion,M,2026-11-01,7.8,305,FRED,True
@@ -32,12 +32,12 @@ W875RX1,Real personal income excl. transfer receipts,USD bn (2017$),M,2026-10-01
 RRSFS,Real retail and food services sales,USD mn (2017$),M,2026-10-01,221711.0,417,FRED,True
 DRCCLACBS,"Credit card delinquency rate, all commercial banks",pct,Q,2026-07-01,2.83,143,FRED,True
 SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-02,7401.26,2512,FRED,True
-VIXCLS,CBOE VIX,index,D,2026-12-01,19.26,9329,FRED,True
+VIXCLS,CBOE VIX,index,D,2026-12-02,18.38,9330,FRED,True
 NASDAQCOM,NASDAQ Composite,index,D,2026-12-02,24689.01,10562,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-11-27,123.9881,5240,FRED,True
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-10-01,23532.8,814,FRED,True
-SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-02,7401.259766,10561,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-02,89.43,5948,YAHOO,True
+SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-03,7405.669922,10562,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-03,91.387001,5949,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-10-31,12.415814,814,NYFED,True
