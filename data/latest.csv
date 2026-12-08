@@ -31,7 +31,7 @@ UMCSENT,U. Michigan consumer sentiment,index,M,2026-10-01,48.0,660,FRED,True
 W875RX1,Real personal income excl. transfer receipts,USD bn (2017$),M,2026-10-01,17056.8,814,FRED,True
 RRSFS,Real retail and food services sales,USD mn (2017$),M,2026-10-01,221711.0,417,FRED,True
 DRCCLACBS,"Credit card delinquency rate, all commercial banks",pct,Q,2026-07-01,2.83,143,FRED,True
-SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-03,7405.98,2513,FRED,True
+SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-07,7222.54,2512,FRED,True
 VIXCLS,CBOE VIX,index,D,2026-12-04,21.67,9332,FRED,True
 NASDAQCOM,NASDAQ Composite,index,D,2026-12-04,24186.78,10564,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-04,124.5892,5245,FRED,True
