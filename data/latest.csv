@@ -11,7 +11,7 @@ PCEPILFE,Core PCE price index (SA),index,M,2026-10-01,131.312,814,FRED,True
 DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-01,86.72,9556,FRED,True
 BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-07,3.63,784,FRED,True
 BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-07,0.96,783,FRED,True
-BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-04,1.56,10231,FRED,True
+BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-07,1.56,10232,FRED,True
 NFCI,Chicago Fed National Financial Conditions Index,index,W,2026-11-27,-0.407,2917,FRED,True
 STLFSI4,St. Louis Fed Financial Stress Index,index,W,2026-11-27,-0.143,1718,FRED,True
 DRTSCILM,SLOOS: net % of banks tightening C&I standards (large/mid firms),pct,Q,2026-10-01,1.7,147,FRED,True
