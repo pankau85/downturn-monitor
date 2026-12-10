@@ -1,19 +1,19 @@
 id,title,units,freq,last_date,last_value,n_obs,source,ok
-T10Y3M,10-Year minus 3-Month Treasury spread,pct pts,D,2026-12-08,0.64,11235,FRED,True
-T10Y2Y,10-Year minus 2-Year Treasury spread,pct pts,D,2026-12-08,0.18,12626,FRED,True
-DGS2,2-Year Treasury yield,pct,D,2026-12-07,4.79,12625,FRED,True
-DGS10,10-Year Treasury yield,pct,D,2026-12-07,5.01,16217,FRED,True
-DFF,Effective federal funds rate (daily),pct,D,2026-12-07,3.89,18604,FRED,True
+T10Y3M,10-Year minus 3-Month Treasury spread,pct pts,D,2026-12-09,0.54,11236,FRED,True
+T10Y2Y,10-Year minus 2-Year Treasury spread,pct pts,D,2026-12-09,0.14,12627,FRED,True
+DGS2,2-Year Treasury yield,pct,D,2026-12-08,4.83,12626,FRED,True
+DGS10,10-Year Treasury yield,pct,D,2026-12-08,5.01,16218,FRED,True
+DFF,Effective federal funds rate (daily),pct,D,2026-12-08,3.89,18605,FRED,True
 FEDFUNDS,Effective federal funds rate (monthly),pct,M,2026-11-01,3.88,815,FRED,True
-DFII10,10-Year TIPS real yield,pct,D,2026-12-07,2.89,5986,FRED,True
+DFII10,10-Year TIPS real yield,pct,D,2026-12-08,2.88,5987,FRED,True
 CPIAUCSL,"CPI, all items (SA)",index,M,2026-10-01,337.476,813,FRED,True
 PCEPILFE,Core PCE price index (SA),index,M,2026-10-01,131.312,814,FRED,True
-DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-01,86.72,9556,FRED,True
-BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-07,3.63,784,FRED,True
-BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-07,0.96,783,FRED,True
-BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-07,1.56,10232,FRED,True
-NFCI,Chicago Fed National Financial Conditions Index,index,W,2026-11-27,-0.407,2917,FRED,True
-STLFSI4,St. Louis Fed Financial Stress Index,index,W,2026-11-27,-0.143,1718,FRED,True
+DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-08,84.21,9561,FRED,True
+BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-08,3.6,785,FRED,True
+BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-08,0.95,784,FRED,True
+BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-08,1.55,10233,FRED,True
+NFCI,Chicago Fed National Financial Conditions Index,index,W,2026-12-04,-0.422,2918,FRED,True
+STLFSI4,St. Louis Fed Financial Stress Index,index,W,2026-12-04,-0.4519,1719,FRED,True
 DRTSCILM,SLOOS: net % of banks tightening C&I standards (large/mid firms),pct,Q,2026-10-01,1.7,147,FRED,True
 SAHMREALTIME,Real-time Sahm Rule recession indicator,pct pts,M,2026-11-01,-0.03,803,FRED,True
 UNRATE,Unemployment rate,pct,M,2026-11-01,4.0,814,FRED,True
@@ -31,13 +31,13 @@ UMCSENT,U. Michigan consumer sentiment,index,M,2026-10-01,48.0,660,FRED,True
 W875RX1,Real personal income excl. transfer receipts,USD bn (2017$),M,2026-10-01,17056.8,814,FRED,True
 RRSFS,Real retail and food services sales,USD mn (2017$),M,2026-10-01,221711.0,417,FRED,True
 DRCCLACBS,"Credit card delinquency rate, all commercial banks",pct,Q,2026-07-01,2.83,143,FRED,True
-SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-07,7222.54,2512,FRED,True
-VIXCLS,CBOE VIX,index,D,2026-12-07,23.26,9333,FRED,True
-NASDAQCOM,NASDAQ Composite,index,D,2026-12-07,23826.04,10565,FRED,True
+SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-08,7257.08,2511,FRED,True
+VIXCLS,CBOE VIX,index,D,2026-12-08,21.83,9334,FRED,True
+NASDAQCOM,NASDAQ Composite,index,D,2026-12-08,24026.1,10566,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-04,124.5892,5245,FRED,True
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-10-01,23532.8,814,FRED,True
-SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-08,7257.080078,10565,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-08,93.5121,5952,YAHOO,True
+SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-09,7258.069824,10566,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-09,88.736397,5953,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-11-30,15.689511,815,NYFED,True
