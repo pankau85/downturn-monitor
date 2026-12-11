@@ -33,11 +33,11 @@ RRSFS,Real retail and food services sales,USD mn (2017$),M,2026-10-01,221711.0,4
 DRCCLACBS,"Credit card delinquency rate, all commercial banks",pct,Q,2026-07-01,2.83,143,FRED,True
 SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-09,7258.07,2512,FRED,True
 VIXCLS,CBOE VIX,index,D,2026-12-09,20.73,9335,FRED,True
-NASDAQCOM,NASDAQ Composite,index,D,2026-12-09,24063.38,10567,FRED,True
+NASDAQCOM,NASDAQ Composite,index,D,2026-12-10,23334.34,10568,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-04,124.5892,5245,FRED,True
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-10-01,23532.8,814,FRED,True
 SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-10,7046.569824,10567,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-10,86.0886,5954,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-10,86.089996,5954,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-11-30,15.689511,815,NYFED,True
