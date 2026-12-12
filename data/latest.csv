@@ -33,7 +33,7 @@ RRSFS,Real retail and food services sales,USD mn (2017$),M,2026-10-01,221711.0,4
 DRCCLACBS,"Credit card delinquency rate, all commercial banks",pct,Q,2026-07-01,2.83,143,FRED,True
 SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-11,7066.17,2514,FRED,True
 VIXCLS,CBOE VIX,index,D,2026-12-10,26.23,9336,FRED,True
-NASDAQCOM,NASDAQ Composite,index,D,2026-12-10,23334.34,10568,FRED,True
+NASDAQCOM,NASDAQ Composite,index,D,2026-12-11,23587.96,10569,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-04,124.5892,5245,FRED,True
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
