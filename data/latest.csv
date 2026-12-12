@@ -1,17 +1,17 @@
 id,title,units,freq,last_date,last_value,n_obs,source,ok
-T10Y3M,10-Year minus 3-Month Treasury spread,pct pts,D,2026-12-10,0.57,11237,FRED,True
-T10Y2Y,10-Year minus 2-Year Treasury spread,pct pts,D,2026-12-10,0.15,12628,FRED,True
-DGS2,2-Year Treasury yield,pct,D,2026-12-09,4.78,12627,FRED,True
-DGS10,10-Year Treasury yield,pct,D,2026-12-09,4.92,16219,FRED,True
-DFF,Effective federal funds rate (daily),pct,D,2026-12-09,3.89,18606,FRED,True
+T10Y3M,10-Year minus 3-Month Treasury spread,pct pts,D,2026-12-11,0.51,11238,FRED,True
+T10Y2Y,10-Year minus 2-Year Treasury spread,pct pts,D,2026-12-11,0.14,12629,FRED,True
+DGS2,2-Year Treasury yield,pct,D,2026-12-10,4.78,12628,FRED,True
+DGS10,10-Year Treasury yield,pct,D,2026-12-10,4.93,16220,FRED,True
+DFF,Effective federal funds rate (daily),pct,D,2026-12-10,4.14,18607,FRED,True
 FEDFUNDS,Effective federal funds rate (monthly),pct,M,2026-11-01,3.88,815,FRED,True
-DFII10,10-Year TIPS real yield,pct,D,2026-12-09,2.81,5988,FRED,True
+DFII10,10-Year TIPS real yield,pct,D,2026-12-10,2.8,5989,FRED,True
 CPIAUCSL,"CPI, all items (SA)",index,M,2026-11-01,337.196,814,FRED,True
 PCEPILFE,Core PCE price index (SA),index,M,2026-10-01,131.312,814,FRED,True
 DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-08,84.21,9561,FRED,True
-BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-09,3.65,786,FRED,True
-BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-09,0.95,785,FRED,True
-BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-09,1.57,10234,FRED,True
+BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-10,3.76,786,FRED,True
+BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-10,0.97,785,FRED,True
+BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-10,1.56,10235,FRED,True
 NFCI,Chicago Fed National Financial Conditions Index,index,W,2026-12-04,-0.422,2918,FRED,True
 STLFSI4,St. Louis Fed Financial Stress Index,index,W,2026-12-04,-0.4519,1719,FRED,True
 DRTSCILM,SLOOS: net % of banks tightening C&I standards (large/mid firms),pct,Q,2026-10-01,1.7,147,FRED,True
@@ -31,13 +31,13 @@ UMCSENT,U. Michigan consumer sentiment,index,M,2026-10-01,48.0,660,FRED,True
 W875RX1,Real personal income excl. transfer receipts,USD bn (2017$),M,2026-10-01,17056.8,814,FRED,True
 RRSFS,Real retail and food services sales,USD mn (2017$),M,2026-10-01,221711.0,417,FRED,True
 DRCCLACBS,"Credit card delinquency rate, all commercial banks",pct,Q,2026-07-01,2.83,143,FRED,True
-SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-09,7258.07,2512,FRED,True
-VIXCLS,CBOE VIX,index,D,2026-12-09,20.73,9335,FRED,True
+SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-11,7066.17,2514,FRED,True
+VIXCLS,CBOE VIX,index,D,2026-12-10,26.23,9336,FRED,True
 NASDAQCOM,NASDAQ Composite,index,D,2026-12-10,23334.34,10568,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-04,124.5892,5245,FRED,True
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-10-01,23532.8,814,FRED,True
-SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-10,7046.569824,10567,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-10,86.089996,5954,YAHOO,True
+SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-11,7066.169922,10568,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-11,87.589996,5955,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-11-30,15.689511,815,NYFED,True
