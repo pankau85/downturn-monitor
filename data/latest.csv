@@ -1,17 +1,17 @@
 id,title,units,freq,last_date,last_value,n_obs,source,ok
-T10Y3M,10-Year minus 3-Month Treasury spread,pct pts,D,2026-12-15,0.45,11240,FRED,True
-T10Y2Y,10-Year minus 2-Year Treasury spread,pct pts,D,2026-12-15,0.17,12631,FRED,True
-DGS2,2-Year Treasury yield,pct,D,2026-12-14,4.72,12630,FRED,True
-DGS10,10-Year Treasury yield,pct,D,2026-12-14,4.86,16222,FRED,True
-DFF,Effective federal funds rate (daily),pct,D,2026-12-14,4.14,18611,FRED,True
+T10Y3M,10-Year minus 3-Month Treasury spread,pct pts,D,2026-12-16,0.51,11241,FRED,True
+T10Y2Y,10-Year minus 2-Year Treasury spread,pct pts,D,2026-12-16,0.19,12632,FRED,True
+DGS2,2-Year Treasury yield,pct,D,2026-12-15,4.67,12631,FRED,True
+DGS10,10-Year Treasury yield,pct,D,2026-12-15,4.84,16223,FRED,True
+DFF,Effective federal funds rate (daily),pct,D,2026-12-15,4.14,18612,FRED,True
 FEDFUNDS,Effective federal funds rate (monthly),pct,M,2026-11-01,3.88,815,FRED,True
-DFII10,10-Year TIPS real yield,pct,D,2026-12-14,2.78,5991,FRED,True
+DFII10,10-Year TIPS real yield,pct,D,2026-12-15,2.77,5992,FRED,True
 CPIAUCSL,"CPI, all items (SA)",index,M,2026-11-01,337.196,814,FRED,True
 PCEPILFE,Core PCE price index (SA),index,M,2026-10-01,131.312,814,FRED,True
-DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-08,84.21,9561,FRED,True
+DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-15,77.73,9566,FRED,True
 BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-15,3.91,785,FRED,True
 BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-15,1.03,784,FRED,True
-BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-14,1.62,10237,FRED,True
+BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-15,1.65,10238,FRED,True
 NFCI,Chicago Fed National Financial Conditions Index,index,W,2026-12-11,-0.433,2919,FRED,True
 STLFSI4,St. Louis Fed Financial Stress Index,index,W,2026-12-11,-0.2243,1720,FRED,True
 DRTSCILM,SLOOS: net % of banks tightening C&I standards (large/mid firms),pct,Q,2026-10-01,1.7,147,FRED,True
@@ -38,6 +38,6 @@ DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-11,125.1602,525
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-10-01,23532.8,814,FRED,True
-SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-16,6988.859863,10571,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-16,87.083099,5958,YAHOO,True
+SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-16,6974.080078,10571,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-16,86.562302,5958,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-11-30,15.689511,815,NYFED,True
