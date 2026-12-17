@@ -21,7 +21,7 @@ ICSA,Initial jobless claims (SA),persons,W,2026-12-12,181000.0,3128,FRED,True
 CCSA,Continued jobless claims (SA),persons,W,2026-12-05,1683000.0,3127,FRED,True
 PAYEMS,Total nonfarm payrolls (SA),thousands,M,2026-11-01,159209.0,815,FRED,True
 CFNAIMA3,"Chicago Fed National Activity Index, 3-month MA",index,M,2026-10-01,-0.05,714,FRED,True
-WEI,Weekly Economic Index (Lewis-Mertens-Stock),index,W,2026-12-05,3.13,988,FRED,True
+WEI,Weekly Economic Index (Lewis-Mertens-Stock),index,W,2026-12-12,2.6,989,FRED,True
 PERMIT,"Building permits, new private housing (SAAR)",thousands,M,2026-11-01,1191.0,803,FRED,True
 NEWORDER,Mfg new orders: nondefense capital goods ex aircraft,USD mn,M,2026-10-01,89477.0,417,FRED,True
 INDPRO,Industrial production index,index,M,2026-11-01,102.2902,815,FRED,True
@@ -38,6 +38,6 @@ DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-11,125.1602,525
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-10-01,23532.8,814,FRED,True
-SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-17,7161.069824,10572,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-17,86.640404,5959,YAHOO,True
+SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-17,7174.629883,10572,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-17,86.614304,5959,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-11-30,15.689511,815,NYFED,True
