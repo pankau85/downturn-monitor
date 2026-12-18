@@ -38,6 +38,6 @@ DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-11,125.1602,525
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-10-01,23532.8,814,FRED,True
-SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-18,7309.910156,10573,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-18,88.178802,5960,YAHOO,True
+SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-18,7295.560059,10573,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-18,88.026199,5960,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-11-30,15.689511,815,NYFED,True
