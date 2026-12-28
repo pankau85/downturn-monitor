@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T16:49:58Z",
+ "generated_at": "2026-12-28T21:28:05Z",
  "summary": {
-  "ok": 42,
-  "failed": 0,
+  "ok": 40,
+  "failed": 2,
   "fred_ok": 39,
   "fred_total": 39
  },
@@ -11,253 +11,253 @@
    "ok": true,
    "n": 11247,
    "end": "2026-12-24",
-   "secs": 0.31
+   "secs": 0.36
   },
   "T10Y2Y": {
    "ok": true,
    "n": 12638,
    "end": "2026-12-24",
-   "secs": 0.24
+   "secs": 0.25
   },
   "DGS2": {
    "ok": true,
-   "n": 12636,
-   "end": "2026-12-22",
-   "secs": 0.25
+   "n": 12638,
+   "end": "2026-12-24",
+   "secs": 0.24
   },
   "DGS10": {
    "ok": true,
-   "n": 16228,
-   "end": "2026-12-22",
-   "secs": 0.48
+   "n": 16230,
+   "end": "2026-12-24",
+   "secs": 0.3
   },
   "DFF": {
    "ok": true,
-   "n": 18619,
-   "end": "2026-12-22",
-   "secs": 0.31
+   "n": 18622,
+   "end": "2026-12-25",
+   "secs": 4.38
   },
   "FEDFUNDS": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.22
+   "secs": 0.27
   },
   "DFII10": {
    "ok": true,
-   "n": 5997,
-   "end": "2026-12-22",
+   "n": 5999,
+   "end": "2026-12-24",
    "secs": 0.22
   },
   "CPIAUCSL": {
    "ok": true,
    "n": 814,
    "end": "2026-11-01",
-   "secs": 0.2
+   "secs": 0.3
   },
   "PCEPILFE": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.25
+   "secs": 0.38
   },
   "DCOILWTICO": {
    "ok": true,
    "n": 9571,
    "end": "2026-12-22",
-   "secs": 0.26
+   "secs": 0.38
   },
   "BAMLH0A0HYM2": {
    "ok": true,
-   "n": 786,
-   "end": "2026-12-23",
-   "secs": 0.2
+   "n": 784,
+   "end": "2026-12-24",
+   "secs": 0.33
   },
   "BAMLC0A0CM": {
    "ok": true,
-   "n": 785,
-   "end": "2026-12-23",
-   "secs": 0.18
+   "n": 783,
+   "end": "2026-12-24",
+   "secs": 0.54
   },
   "BAA10Y": {
    "ok": true,
    "n": 10244,
    "end": "2026-12-23",
-   "secs": 2.23
+   "secs": 2.68
   },
   "NFCI": {
    "ok": true,
    "n": 2920,
    "end": "2026-12-18",
-   "secs": 0.24
+   "secs": 0.19
   },
   "STLFSI4": {
    "ok": true,
    "n": 1721,
    "end": "2026-12-18",
-   "secs": 0.23
+   "secs": 0.16
   },
   "DRTSCILM": {
    "ok": true,
    "n": 147,
    "end": "2026-10-01",
-   "secs": 0.23
+   "secs": 0.38
   },
   "SAHMREALTIME": {
    "ok": true,
    "n": 803,
    "end": "2026-11-01",
-   "secs": 0.19
+   "secs": 0.28
   },
   "UNRATE": {
    "ok": true,
    "n": 814,
    "end": "2026-11-01",
-   "secs": 0.2
+   "secs": 0.31
   },
   "ICSA": {
    "ok": true,
    "n": 3129,
    "end": "2026-12-19",
-   "secs": 0.83
+   "secs": 0.34
   },
   "CCSA": {
    "ok": true,
    "n": 3128,
    "end": "2026-12-12",
-   "secs": 0.8
+   "secs": 0.41
   },
   "PAYEMS": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.19
+   "secs": 0.31
   },
   "CFNAIMA3": {
    "ok": true,
    "n": 715,
    "end": "2026-11-01",
-   "secs": 0.2
+   "secs": 0.26
   },
   "WEI": {
    "ok": true,
    "n": 990,
    "end": "2026-12-19",
-   "secs": 0.43
+   "secs": 0.67
   },
   "PERMIT": {
    "ok": true,
    "n": 803,
    "end": "2026-11-01",
-   "secs": 0.21
+   "secs": 0.4
   },
   "NEWORDER": {
    "ok": true,
    "n": 418,
    "end": "2026-11-01",
-   "secs": 0.19
+   "secs": 0.35
   },
   "INDPRO": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.19
+   "secs": 1.18
   },
   "GACDFSA066MSFRBPHI": {
    "ok": true,
    "n": 704,
    "end": "2026-12-01",
-   "secs": 0.37
+   "secs": 0.28
   },
   "GACDISA066MSFRBNY": {
    "ok": true,
    "n": 306,
    "end": "2026-12-01",
-   "secs": 0.23
+   "secs": 0.45
   },
   "UMCSENT": {
    "ok": true,
    "n": 661,
    "end": "2026-11-01",
-   "secs": 0.21
+   "secs": 0.3
   },
   "W875RX1": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.21
+   "secs": 0.37
   },
   "RRSFS": {
    "ok": true,
    "n": 418,
    "end": "2026-11-01",
-   "secs": 0.48
+   "secs": 0.27
   },
   "DRCCLACBS": {
    "ok": true,
    "n": 143,
    "end": "2026-07-01",
-   "secs": 0.21
+   "secs": 0.3
   },
   "SP500": {
    "ok": true,
    "n": 2512,
    "end": "2026-12-23",
-   "secs": 0.08
+   "secs": 0.4
   },
   "VIXCLS": {
    "ok": true,
-   "n": 9345,
-   "end": "2026-12-23",
-   "secs": 0.26
+   "n": 9346,
+   "end": "2026-12-24",
+   "secs": 0.48
   },
   "NASDAQCOM": {
    "ok": true,
    "n": 10578,
    "end": "2026-12-24",
-   "secs": 0.25
+   "secs": 0.44
   },
   "DTWEXBGS": {
    "ok": true,
-   "n": 5255,
-   "end": "2026-12-18",
-   "secs": 0.24
+   "n": 5259,
+   "end": "2026-12-24",
+   "secs": 1.71
   },
   "USREC": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.24
+   "secs": 0.11
   },
   "RECPROUSM156N": {
    "ok": true,
    "n": 713,
    "end": "2026-10-01",
-   "secs": 0.35
+   "secs": 0.3
   },
   "M2SL": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.19
+   "secs": 0.26
   },
   "SPX": {
-   "ok": true,
-   "n": 10577,
+   "ok": false,
+   "kept_previous": true,
    "end": "2026-12-24",
-   "secs": 0.52
+   "error": "GET failed after 3 attempts: https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=0&period2=1798493265&interval=1d&includePrePost=false :: HTTP Error 429: Too Many Requests"
   },
   "MOVE": {
-   "ok": true,
-   "n": 5964,
+   "ok": false,
+   "kept_previous": true,
    "end": "2026-12-24",
-   "secs": 0.37
+   "error": "GET failed after 3 attempts: https://query1.finance.yahoo.com/v8/finance/chart/%5EMOVE?period1=0&period2=1798493274&interval=1d&includePrePost=false :: HTTP Error 429: Too Many Requests"
   },
   "NYFEDPROB": {
    "ok": true,
    "n": 815,
    "end": "2027-11-30",
-   "secs": 0.49
+   "secs": 0.99
   }
  }
 }
