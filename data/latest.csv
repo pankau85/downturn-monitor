@@ -9,8 +9,8 @@ DFII10,10-Year TIPS real yield,pct,D,2026-12-24,2.87,5999,FRED,True
 CPIAUCSL,"CPI, all items (SA)",index,M,2026-11-01,337.196,814,FRED,True
 PCEPILFE,Core PCE price index (SA),index,M,2026-11-01,131.71,815,FRED,True
 DCOILWTICO,WTI crude oil spot,USD/bbl,D,2026-12-22,86.64,9571,FRED,True
-BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-24,3.53,784,FRED,True
-BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-24,0.96,783,FRED,True
+BAMLH0A0HYM2,ICE BofA US High Yield OAS,pct,D,2026-12-28,3.52,784,FRED,True
+BAMLC0A0CM,ICE BofA US Corporate (IG) OAS,pct,D,2026-12-28,0.96,783,FRED,True
 BAA10Y,Moody's Baa corporate yield minus 10-Year Treasury,pct pts,D,2026-12-23,1.58,10244,FRED,True
 NFCI,Chicago Fed National Financial Conditions Index,index,W,2026-12-18,-0.438,2920,FRED,True
 STLFSI4,St. Louis Fed Financial Stress Index,index,W,2026-12-18,-0.2358,1721,FRED,True
@@ -31,13 +31,13 @@ UMCSENT,U. Michigan consumer sentiment,index,M,2026-11-01,51.5,661,FRED,True
 W875RX1,Real personal income excl. transfer receipts,USD bn (2017$),M,2026-11-01,17120.1,815,FRED,True
 RRSFS,Real retail and food services sales,USD mn (2017$),M,2026-11-01,222048.0,418,FRED,True
 DRCCLACBS,"Credit card delinquency rate, all commercial banks",pct,Q,2026-07-01,2.83,143,FRED,True
-SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-24,7430.93,2511,FRED,True
-VIXCLS,CBOE VIX,index,D,2026-12-24,14.82,9346,FRED,True
-NASDAQCOM,NASDAQ Composite,index,D,2026-12-24,25187.15,10578,FRED,True
+SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-28,7418.97,2511,FRED,True
+VIXCLS,CBOE VIX,index,D,2026-12-28,15.43,9347,FRED,True
+NASDAQCOM,NASDAQ Composite,index,D,2026-12-28,25090.63,10579,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-24,125.3748,5259,FRED,True
 USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-11-01,23623.4,815,FRED,True
-SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-28,7418.970215,10578,YAHOO,True
-MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-28,88.688004,5965,YAHOO,True
+SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-29,7377.75,10579,YAHOO,True
+MOVE,ICE BofA MOVE index (Treasury implied vol),index,D,2026-12-29,89.112503,5966,YAHOO,True
 NYFEDPROB,NY Fed recession probability (yield-curve model); rows dated by the month predicted,pct,M,2027-11-30,15.689511,815,NYFED,True
