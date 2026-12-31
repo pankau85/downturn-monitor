@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:23:34Z",
+ "generated_at": "2026-12-31T18:37:49Z",
  "summary": {
   "ok": 42,
   "failed": 0,
@@ -11,253 +11,253 @@
    "ok": true,
    "n": 11250,
    "end": "2026-12-30",
-   "secs": 3.09
+   "secs": 0.63
   },
   "T10Y2Y": {
    "ok": true,
    "n": 12641,
    "end": "2026-12-30",
-   "secs": 2.97
+   "secs": 0.44
   },
   "DGS2": {
    "ok": true,
    "n": 12640,
    "end": "2026-12-29",
-   "secs": 3.63
+   "secs": 0.59
   },
   "DGS10": {
    "ok": true,
    "n": 16232,
    "end": "2026-12-29",
-   "secs": 4.53
+   "secs": 0.24
   },
   "DFF": {
    "ok": true,
    "n": 18626,
    "end": "2026-12-29",
-   "secs": 0.18
+   "secs": 4.03
   },
   "FEDFUNDS": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.32
+   "secs": 0.34
   },
   "DFII10": {
    "ok": true,
    "n": 6001,
    "end": "2026-12-29",
-   "secs": 0.21
+   "secs": 0.31
   },
   "CPIAUCSL": {
    "ok": true,
    "n": 814,
    "end": "2026-11-01",
-   "secs": 0.75
+   "secs": 0.35
   },
   "PCEPILFE": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.29
+   "secs": 0.54
   },
   "DCOILWTICO": {
    "ok": true,
    "n": 9575,
    "end": "2026-12-29",
-   "secs": 2.42
+   "secs": 0.36
   },
   "BAMLH0A0HYM2": {
    "ok": true,
    "n": 785,
-   "end": "2026-12-29",
-   "secs": 0.51
+   "end": "2026-12-30",
+   "secs": 0.36
   },
   "BAMLC0A0CM": {
    "ok": true,
    "n": 784,
-   "end": "2026-12-29",
-   "secs": 0.32
+   "end": "2026-12-30",
+   "secs": 0.35
   },
   "BAA10Y": {
    "ok": true,
    "n": 10247,
    "end": "2026-12-29",
-   "secs": 2.2
+   "secs": 0.37
   },
   "NFCI": {
    "ok": true,
    "n": 2921,
    "end": "2026-12-25",
-   "secs": 0.47
+   "secs": 0.15
   },
   "STLFSI4": {
    "ok": true,
    "n": 1722,
    "end": "2026-12-25",
-   "secs": 0.83
+   "secs": 0.71
   },
   "DRTSCILM": {
    "ok": true,
    "n": 147,
    "end": "2026-10-01",
-   "secs": 0.41
+   "secs": 0.3
   },
   "SAHMREALTIME": {
    "ok": true,
    "n": 803,
    "end": "2026-11-01",
-   "secs": 0.42
+   "secs": 0.39
   },
   "UNRATE": {
    "ok": true,
    "n": 814,
    "end": "2026-11-01",
-   "secs": 0.53
+   "secs": 0.4
   },
   "ICSA": {
    "ok": true,
-   "n": 3129,
-   "end": "2026-12-19",
-   "secs": 0.32
+   "n": 3130,
+   "end": "2026-12-26",
+   "secs": 0.4
   },
   "CCSA": {
    "ok": true,
-   "n": 3128,
-   "end": "2026-12-12",
-   "secs": 1.03
+   "n": 3129,
+   "end": "2026-12-19",
+   "secs": 0.84
   },
   "PAYEMS": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.4
+   "secs": 0.28
   },
   "CFNAIMA3": {
    "ok": true,
    "n": 715,
    "end": "2026-11-01",
-   "secs": 0.46
+   "secs": 0.54
   },
   "WEI": {
    "ok": true,
-   "n": 990,
-   "end": "2026-12-19",
-   "secs": 0.28
+   "n": 991,
+   "end": "2026-12-26",
+   "secs": 0.8
   },
   "PERMIT": {
    "ok": true,
    "n": 803,
    "end": "2026-11-01",
-   "secs": 0.32
+   "secs": 0.37
   },
   "NEWORDER": {
    "ok": true,
    "n": 418,
    "end": "2026-11-01",
-   "secs": 0.11
+   "secs": 0.36
   },
   "INDPRO": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.28
+   "secs": 0.43
   },
   "GACDFSA066MSFRBPHI": {
    "ok": true,
    "n": 704,
    "end": "2026-12-01",
-   "secs": 0.3
+   "secs": 0.53
   },
   "GACDISA066MSFRBNY": {
    "ok": true,
    "n": 306,
    "end": "2026-12-01",
-   "secs": 0.34
+   "secs": 0.62
   },
   "UMCSENT": {
    "ok": true,
    "n": 661,
    "end": "2026-11-01",
-   "secs": 0.3
+   "secs": 0.65
   },
   "W875RX1": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.33
+   "secs": 0.34
   },
   "RRSFS": {
    "ok": true,
    "n": 418,
    "end": "2026-11-01",
-   "secs": 0.26
+   "secs": 0.12
   },
   "DRCCLACBS": {
    "ok": true,
    "n": 143,
    "end": "2026-07-01",
-   "secs": 0.29
+   "secs": 0.44
   },
   "SP500": {
    "ok": true,
    "n": 2512,
-   "end": "2026-12-29",
+   "end": "2026-12-30",
    "secs": 0.35
   },
   "VIXCLS": {
    "ok": true,
-   "n": 9348,
-   "end": "2026-12-29",
-   "secs": 0.46
+   "n": 9349,
+   "end": "2026-12-30",
+   "secs": 2.5
   },
   "NASDAQCOM": {
    "ok": true,
-   "n": 10580,
-   "end": "2026-12-29",
-   "secs": 2.44
+   "n": 10581,
+   "end": "2026-12-30",
+   "secs": 0.42
   },
   "DTWEXBGS": {
    "ok": true,
    "n": 5259,
    "end": "2026-12-24",
-   "secs": 0.66
+   "secs": 0.26
   },
   "USREC": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.24
+   "secs": 0.5
   },
   "RECPROUSM156N": {
    "ok": true,
    "n": 713,
    "end": "2026-10-01",
-   "secs": 0.22
+   "secs": 0.73
   },
   "M2SL": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.29
+   "secs": 0.31
   },
   "SPX": {
    "ok": true,
-   "n": 10580,
-   "end": "2026-12-30",
-   "secs": 0.4
+   "n": 10581,
+   "end": "2026-12-31",
+   "secs": 0.26
   },
   "MOVE": {
    "ok": true,
-   "n": 5967,
-   "end": "2026-12-30",
-   "secs": 0.31
+   "n": 5968,
+   "end": "2026-12-31",
+   "secs": 0.15
   },
   "NYFEDPROB": {
    "ok": true,
    "n": 815,
    "end": "2027-11-30",
-   "secs": 0.32
+   "secs": 0.57
   }
  }
 }
