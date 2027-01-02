@@ -35,7 +35,7 @@ SP500,"S&P 500 (FRED, trailing 10 years)",index,D,2026-12-30,7331.44,2512,FRED,T
 VIXCLS,CBOE VIX,index,D,2026-12-30,16.82,9349,FRED,True
 NASDAQCOM,NASDAQ Composite,index,D,2026-12-31,24493.17,10582,FRED,True
 DTWEXBGS,"Trade-weighted US dollar index, broad",index,D,2026-12-24,125.3748,5259,FRED,True
-USREC,NBER recession indicator (1 = recession),flag,M,2026-11-01,0.0,815,FRED,True
+USREC,NBER recession indicator (1 = recession),flag,M,2026-12-01,0.0,816,FRED,True
 RECPROUSM156N,Smoothed US recession probabilities (Chauvet-Piger),pct,M,2026-10-01,1.18,713,FRED,True
 M2SL,M2 money stock (SA),USD bn,M,2026-11-01,23623.4,815,FRED,True
 SPX,"S&P 500 (Yahoo Finance, full daily history)",index,D,2026-12-31,7265.609863,10581,YAHOO,True

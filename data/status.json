@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:25:03Z",
+ "generated_at": "2027-01-02T17:22:27Z",
  "summary": {
   "ok": 42,
   "failed": 0,
@@ -11,19 +11,19 @@
    "ok": true,
    "n": 11251,
    "end": "2026-12-31",
-   "secs": 0.57
+   "secs": 0.36
   },
   "T10Y2Y": {
    "ok": true,
    "n": 12642,
    "end": "2026-12-31",
-   "secs": 0.38
+   "secs": 0.32
   },
   "DGS2": {
    "ok": true,
    "n": 12641,
    "end": "2026-12-30",
-   "secs": 0.23
+   "secs": 0.33
   },
   "DGS10": {
    "ok": true,
@@ -35,25 +35,25 @@
    "ok": true,
    "n": 18627,
    "end": "2026-12-30",
-   "secs": 0.42
+   "secs": 0.26
   },
   "FEDFUNDS": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.35
+   "secs": 0.69
   },
   "DFII10": {
    "ok": true,
    "n": 6002,
    "end": "2026-12-30",
-   "secs": 0.35
+   "secs": 0.31
   },
   "CPIAUCSL": {
    "ok": true,
    "n": 814,
    "end": "2026-11-01",
-   "secs": 0.3
+   "secs": 0.23
   },
   "PCEPILFE": {
    "ok": true,
@@ -65,97 +65,97 @@
    "ok": true,
    "n": 9575,
    "end": "2026-12-29",
-   "secs": 0.37
+   "secs": 0.38
   },
   "BAMLH0A0HYM2": {
    "ok": true,
    "n": 785,
    "end": "2026-12-30",
-   "secs": 0.27
+   "secs": 0.31
   },
   "BAMLC0A0CM": {
    "ok": true,
    "n": 784,
    "end": "2026-12-30",
-   "secs": 0.44
+   "secs": 0.32
   },
   "BAA10Y": {
    "ok": true,
    "n": 10248,
    "end": "2026-12-30",
-   "secs": 0.45
+   "secs": 0.43
   },
   "NFCI": {
    "ok": true,
    "n": 2921,
    "end": "2026-12-25",
-   "secs": 0.46
+   "secs": 0.4
   },
   "STLFSI4": {
    "ok": true,
    "n": 1722,
    "end": "2026-12-25",
-   "secs": 0.31
+   "secs": 0.32
   },
   "DRTSCILM": {
    "ok": true,
    "n": 147,
    "end": "2026-10-01",
-   "secs": 0.26
+   "secs": 0.3
   },
   "SAHMREALTIME": {
    "ok": true,
    "n": 803,
    "end": "2026-11-01",
-   "secs": 0.19
+   "secs": 0.26
   },
   "UNRATE": {
    "ok": true,
    "n": 814,
    "end": "2026-11-01",
-   "secs": 0.33
+   "secs": 0.25
   },
   "ICSA": {
    "ok": true,
    "n": 3130,
    "end": "2026-12-26",
-   "secs": 0.38
+   "secs": 0.27
   },
   "CCSA": {
    "ok": true,
    "n": 3129,
    "end": "2026-12-19",
-   "secs": 0.46
+   "secs": 0.27
   },
   "PAYEMS": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.28
+   "secs": 0.22
   },
   "CFNAIMA3": {
    "ok": true,
    "n": 715,
    "end": "2026-11-01",
-   "secs": 0.64
+   "secs": 0.24
   },
   "WEI": {
    "ok": true,
    "n": 991,
    "end": "2026-12-26",
-   "secs": 0.47
+   "secs": 0.24
   },
   "PERMIT": {
    "ok": true,
    "n": 803,
    "end": "2026-11-01",
-   "secs": 0.37
+   "secs": 0.22
   },
   "NEWORDER": {
    "ok": true,
    "n": 418,
    "end": "2026-11-01",
-   "secs": 0.25
+   "secs": 0.33
   },
   "INDPRO": {
    "ok": true,
@@ -167,97 +167,97 @@
    "ok": true,
    "n": 704,
    "end": "2026-12-01",
-   "secs": 0.51
+   "secs": 0.26
   },
   "GACDISA066MSFRBNY": {
    "ok": true,
    "n": 306,
    "end": "2026-12-01",
-   "secs": 0.3
+   "secs": 0.4
   },
   "UMCSENT": {
    "ok": true,
    "n": 661,
    "end": "2026-11-01",
-   "secs": 0.24
+   "secs": 0.37
   },
   "W875RX1": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.29
+   "secs": 0.3
   },
   "RRSFS": {
    "ok": true,
    "n": 418,
    "end": "2026-11-01",
-   "secs": 0.28
+   "secs": 0.26
   },
   "DRCCLACBS": {
    "ok": true,
    "n": 143,
    "end": "2026-07-01",
-   "secs": 0.35
+   "secs": 0.22
   },
   "SP500": {
    "ok": true,
    "n": 2512,
    "end": "2026-12-30",
-   "secs": 0.29
+   "secs": 0.18
   },
   "VIXCLS": {
    "ok": true,
    "n": 9349,
    "end": "2026-12-30",
-   "secs": 0.49
+   "secs": 0.8
   },
   "NASDAQCOM": {
    "ok": true,
    "n": 10582,
    "end": "2026-12-31",
-   "secs": 0.43
+   "secs": 0.38
   },
   "DTWEXBGS": {
    "ok": true,
    "n": 5259,
    "end": "2026-12-24",
-   "secs": 0.18
+   "secs": 0.24
   },
   "USREC": {
    "ok": true,
-   "n": 815,
-   "end": "2026-11-01",
-   "secs": 0.16
+   "n": 816,
+   "end": "2026-12-01",
+   "secs": 0.26
   },
   "RECPROUSM156N": {
    "ok": true,
    "n": 713,
    "end": "2026-10-01",
-   "secs": 0.4
+   "secs": 0.39
   },
   "M2SL": {
    "ok": true,
    "n": 815,
    "end": "2026-11-01",
-   "secs": 0.4
+   "secs": 0.28
   },
   "SPX": {
    "ok": true,
    "n": 10581,
    "end": "2026-12-31",
-   "secs": 0.18
+   "secs": 0.39
   },
   "MOVE": {
    "ok": true,
    "n": 5968,
    "end": "2026-12-31",
-   "secs": 0.16
+   "secs": 0.17
   },
   "NYFEDPROB": {
    "ok": true,
    "n": 815,
    "end": "2027-11-30",
-   "secs": 0.95
+   "secs": 0.56
   }
  }
 }
